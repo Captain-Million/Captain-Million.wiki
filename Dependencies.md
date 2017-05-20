@@ -1,5 +1,3 @@
-# Dependencies explaination
-
 ## App
 
 ### Client
