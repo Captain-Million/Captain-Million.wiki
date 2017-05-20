@@ -97,7 +97,6 @@
 - chunk-manifest-webpack-plugin **need to check if manifest is in use**
 - copy-webpack-plugin **not in use in configs**
 - rimraf **replace with clean-webpack to clean up npm scripts**
-- react-addons-test-utils **testing...**
 
 ### Still not in use
 
