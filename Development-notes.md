@@ -1,0 +1,14 @@
+# Preview
+
+[master branch live](http://captain-million.herokuapp.com/)
+
+[develop branch live](http://dev-captain-million.herokuapp.com/)
+
+## Known dev issues
+
+### CRLF/LF issues on Windows
+
+ESLint settings don't allow CRLF line endings in our code. Use`git config --global core.autocrlf false` to configure Git to keep original LF line endings. Clone again, if necessary.
+
+## [[Dependencies explaination|Dependencies]]
+
