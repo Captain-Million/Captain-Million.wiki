@@ -1,5 +1,3 @@
-# All NPM scripts explaination
-
 ## Primary Scripts
 
 - `npm run reset-database` creates and populates a `wms` database.
