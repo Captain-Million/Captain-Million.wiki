@@ -107,7 +107,3 @@
 - redux-thunk
 - redux-ava
 - react-redux
-
-### Undefined
-
-- eventsource-polyfill **(deleting...)**
