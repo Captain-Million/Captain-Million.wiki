@@ -70,6 +70,7 @@
 - webpack-externals-plugin
 - webpack-hot-middleware
 - webpack-manifest-plugin
+- chunk-manifest-webpack-plugin
 - react-hot-loader
 - file-loader
 - json-loader
@@ -93,7 +94,6 @@
 
 ### Think if we can delete this
 
-- chunk-manifest-webpack-plugin **need to check if manifest is in use**
 - rimraf **replace with clean-webpack to clean up npm scripts**
 
 ### Still not in use
