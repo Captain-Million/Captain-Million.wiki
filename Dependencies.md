@@ -100,9 +100,9 @@
 ### Still not in use
 
 - redux
-- redux-devtools
-- redux-devtools-dock-monitor
-- redux-devtools-log-monitor
+- redux-devtools **deleting...**
+- redux-devtools-dock-monitor **deleting...**
+- redux-devtools-log-monitor **deleting...**
 - redux-thunk
 - redux-ava
 - react-redux
