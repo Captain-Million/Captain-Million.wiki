@@ -106,3 +106,11 @@
 - redux-thunk
 - redux-ava
 - react-redux
+
+
+## Managing dependencies
+
+We should update them one by one. There is **David** cli tool to see if it is necessary. We can use it **without adding** to a project.
+
+- `npm i -g david` installs globally
+- `david` in project directory shows a report (for current branch)
