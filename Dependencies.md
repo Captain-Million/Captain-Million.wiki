@@ -2,18 +2,16 @@
 
 ## App
 
-## Client
+### Client
 
 - react
-- react-dom": "^15.1.0",
-- react-helmet": "^5.0.2",
-- react-redux": "^5.0.3",
-- react-relay": "0.10.0",
-- react-router": "^4.0.0",
-- react-router-dom": "^4.0.0",
+- react-dom
+- react-helmet
+- react-relay
+- react-router
+- react-router-dom
 
-
-## Server
+### Server
 
 - express
 - express-graphql
@@ -109,7 +107,7 @@
 - redux-devtools-log-monitor
 - redux-thunk
 - redux-ava
-
+- react-redux
 
 ### Undefined
 
