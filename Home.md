@@ -1,6 +1,6 @@
 ## Development notes
 
-[Live example](http://dev-captain-million.herokuapp.com/)(**develop** branch).
+[Live example](http://dev-captain-million.herokuapp.com/) (**develop** branch).
 
 [[NPM scripts explaination|NPM-scripts]]
 
