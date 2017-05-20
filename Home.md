@@ -5,4 +5,4 @@
 
 ## Development notes
 
-[[Dependencies explaination|Dependencies.md]]
+[[Dependencies explaination|Dependencies]]
