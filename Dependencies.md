@@ -37,7 +37,6 @@
 - `mockgoose` for testing mongoose
 - `nyc` for code coverage
 
-
 ### ESLINT-related
 
 - eslint
@@ -100,9 +99,6 @@
 ### Still not in use
 
 - redux
-- redux-devtools **deleting...**
-- redux-devtools-dock-monitor **deleting...**
-- redux-devtools-log-monitor **deleting...**
 - redux-thunk
 - redux-ava
 - react-redux
