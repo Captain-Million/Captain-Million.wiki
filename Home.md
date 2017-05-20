@@ -4,7 +4,9 @@
 
 [develop branch live](http://dev-captain-million.herokuapp.com/)
 
-## Known dev issues
+## Development notes
+
+[[All NPM scripts|All-NPM-scripts]]
 
 ### CRLF/LF issues on Windows
 
@@ -18,6 +20,3 @@ There is **David** cli tool to see if an update is necessary.
 
 - `npm i -g david` installs globally
 - `david` in project directory shows a report (for current branch)
-
-
-
