@@ -92,10 +92,6 @@
 
 ## BS
 
-### Think if we can delete this
-
-- rimraf **replace with clean-webpack to clean up npm scripts**
-
 ### Still not in use
 
 - redux
