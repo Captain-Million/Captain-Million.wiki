@@ -95,7 +95,6 @@
 ### Think if we can delete this
 
 - chunk-manifest-webpack-plugin **need to check if manifest is in use**
-- copy-webpack-plugin **not in use in configs** _deleting_
 - rimraf **replace with clean-webpack to clean up npm scripts**
 
 ### Still not in use
