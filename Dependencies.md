@@ -111,5 +111,3 @@
 ### Undefined
 
 - eventsource-polyfill
-- pre-commit
-- nock
