@@ -1,4 +1,4 @@
-# All NPM scripts
+# All NPM scripts explaination
 
 ## Primary Scripts
 
